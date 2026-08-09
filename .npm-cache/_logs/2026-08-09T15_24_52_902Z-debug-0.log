@@ -1,0 +1,333 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.9.0
+2 info using node@v24.14.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\FRUM\HULK\Bm security\.npmrc
+5 silly config load:file:C:\Users\HP\.npmrc
+6 silly config load:file:C:\Users\HP\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--strict-ssl" "false" "--cache" ".\\.npm-cache"
+9 verbose logfile logs-max:10 dir:D:\FRUM\HULK\Bm security\.npm-cache\_logs\2026-08-09T15_24_52_902Z-
+10 verbose logfile D:\FRUM\HULK\Bm security\.npm-cache\_logs\2026-08-09T15_24_52_902Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 silly idealTree buildDeps
+14 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+15 silly reify mark retired [ 'D:\\FRUM\\HULK\\Bm security\\node_modules\\esbuild' ]
+16 silly reify mark retired [ 'D:\\FRUM\\HULK\\Bm security\\node_modules\\vite' ]
+17 silly reify mark retired [ 'D:\\FRUM\\HULK\\Bm security\\node_modules\\@esbuild\\win32-x64' ]
+18 silly reify mark retired [
+18 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\@rollup\\rollup-win32-x64-msvc'
+18 silly reify ]
+19 silly reify mark retired [ 'D:\\FRUM\\HULK\\Bm security\\node_modules\\caniuse-lite' ]
+20 silly reify mark retired [
+20 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\baseline-browser-mapping',
+20 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\baseline-browser-mapping',
+20 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\baseline-browser-mapping.cmd',
+20 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\baseline-browser-mapping.ps1'
+20 silly reify ]
+21 silly reify mark retired [
+21 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\browserslist',
+21 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\browserslist',
+21 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\browserslist.cmd',
+21 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\browserslist.ps1'
+21 silly reify ]
+22 silly reify mark retired [ 'D:\\FRUM\\HULK\\Bm security\\node_modules\\electron-to-chromium' ]
+23 silly reify mark retired [
+23 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\json5',
+23 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\json5',
+23 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\json5.cmd',
+23 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\json5.ps1'
+23 silly reify ]
+24 silly reify mark retired [
+24 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\jsesc',
+24 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\jsesc',
+24 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\jsesc.cmd',
+24 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\jsesc.ps1'
+24 silly reify ]
+25 silly reify mark retired [ 'D:\\FRUM\\HULK\\Bm security\\node_modules\\node-releases' ]
+26 silly reify mark retired [
+26 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\nanoid',
+26 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\nanoid',
+26 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\nanoid.cmd',
+26 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\nanoid.ps1'
+26 silly reify ]
+27 silly reify mark retired [ 'D:\\FRUM\\HULK\\Bm security\\node_modules\\react' ]
+28 silly reify mark retired [ 'D:\\FRUM\\HULK\\Bm security\\node_modules\\postcss' ]
+29 silly reify mark retired [ 'D:\\FRUM\\HULK\\Bm security\\node_modules\\react-dom' ]
+30 silly reify mark retired [
+30 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\rollup',
+30 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\rollup',
+30 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\rollup.cmd',
+30 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\rollup.ps1'
+30 silly reify ]
+31 silly reify mark retired [
+31 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\semver',
+31 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\semver',
+31 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\semver.cmd',
+31 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\semver.ps1'
+31 silly reify ]
+32 silly reify mark retired [
+32 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\update-browserslist-db',
+32 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\update-browserslist-db',
+32 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\update-browserslist-db.cmd',
+32 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\update-browserslist-db.ps1'
+32 silly reify ]
+33 silly reify mark retired [ 'D:\\FRUM\\HULK\\Bm security\\node_modules\\@babel\\generator' ]
+34 silly reify mark retired [
+34 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\@babel\\parser',
+34 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\parser',
+34 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\parser.cmd',
+34 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\parser.ps1'
+34 silly reify ]
+35 silly reify mark retired [ 'D:\\FRUM\\HULK\\Bm security\\node_modules\\@babel\\traverse' ]
+36 silly reify mark retired [ 'D:\\FRUM\\HULK\\Bm security\\node_modules\\@babel\\types' ]
+37 silly reify mark retired [
+37 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\@rollup\\rollup-win32-x64-gnu'
+37 silly reify ]
+38 silly reify moves {
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\esbuild': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.esbuild-CiBtOFaM',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\vite': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.vite-5hEZgzHH',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\@esbuild\\win32-x64': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\@esbuild\\.win32-x64-M2sC9G6b',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\@rollup\\rollup-win32-x64-msvc': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\@rollup\\.rollup-win32-x64-msvc-78SCLq1v',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\caniuse-lite': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.caniuse-lite-2m4SGJqJ',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\baseline-browser-mapping': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.baseline-browser-mapping-IlOK3FB2',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\baseline-browser-mapping': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.baseline-browser-mapping-uSHFXz6x',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\baseline-browser-mapping.cmd': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.baseline-browser-mapping.cmd-6dNMljBD',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\baseline-browser-mapping.ps1': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.baseline-browser-mapping.ps1-rV9JYqBq',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\browserslist': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.browserslist-mbU6M1lT',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\browserslist': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.browserslist-tHof3jJP',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\browserslist.cmd': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.browserslist.cmd-C7RyU6VF',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\browserslist.ps1': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.browserslist.ps1-jVUW1MYe',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\electron-to-chromium': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.electron-to-chromium-KMNAIbV6',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\json5': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.json5-yTCTdK2e',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\json5': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.json5-Tk6EtzRD',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\json5.cmd': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.json5.cmd-rc3T6hzF',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\json5.ps1': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.json5.ps1-fk2UEUNB',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\jsesc': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.jsesc-i1qsbbAb',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\jsesc': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.jsesc-AJVA4Cgf',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\jsesc.cmd': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.jsesc.cmd-6ETEvUEe',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\jsesc.ps1': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.jsesc.ps1-Q2w5A0fa',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\node-releases': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.node-releases-vkCx9buY',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\nanoid': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.nanoid-CWuFN6Cb',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\nanoid': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.nanoid-ukuHxFf6',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\nanoid.cmd': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.nanoid.cmd-TIllf8rD',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\nanoid.ps1': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.nanoid.ps1-OLwhXulG',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\react': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.react-yWmy1B6A',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\postcss': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.postcss-ydUBwMzI',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\react-dom': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.react-dom-xM26b4cM',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\rollup': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.rollup-CkfMFHYD',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\rollup': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.rollup-0dvXmCZr',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\rollup.cmd': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.rollup.cmd-bv7z4YnA',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\rollup.ps1': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.rollup.ps1-wnZ7mecF',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\semver': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.semver-5IuU76kd',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\semver': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.semver-DJbUqy7E',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\semver.cmd': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.semver.cmd-g90aozyT',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\semver.ps1': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.semver.ps1-sTF8HfFd',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\update-browserslist-db': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.update-browserslist-db-DatblZdb',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\update-browserslist-db': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.update-browserslist-db-Z3vJybJp',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\update-browserslist-db.cmd': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.update-browserslist-db.cmd-1lsGeFDw',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\update-browserslist-db.ps1': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.update-browserslist-db.ps1-l8SAKvAF',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\@babel\\generator': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\@babel\\.generator-uFl78hM1',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\@babel\\parser': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\@babel\\.parser-OpMQcApX',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\parser': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.parser-1b4OBrjj',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\parser.cmd': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.parser.cmd-Vmmr7h8b',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\parser.ps1': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\.bin\\.parser.ps1-tNNuWMQO',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\@babel\\traverse': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\@babel\\.traverse-XLBz53W1',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\@babel\\types': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\@babel\\.types-ToZXVQR3',
+38 silly reify   'D:\\FRUM\\HULK\\Bm security\\node_modules\\@rollup\\rollup-win32-x64-gnu': 'D:\\FRUM\\HULK\\Bm security\\node_modules\\@rollup\\.rollup-win32-x64-gnu-FB0w4GAG'
+38 silly reify }
+39 silly audit bulk request {
+39 silly audit   '@babel/code-frame': [ '7.29.7' ],
+39 silly audit   '@babel/compat-data': [ '7.29.7' ],
+39 silly audit   '@babel/core': [ '7.29.7' ],
+39 silly audit   '@babel/generator': [ '7.29.8' ],
+39 silly audit   '@babel/helper-compilation-targets': [ '7.29.7' ],
+39 silly audit   '@babel/helper-globals': [ '7.29.7' ],
+39 silly audit   '@babel/helper-module-imports': [ '7.29.7' ],
+39 silly audit   '@babel/helper-module-transforms': [ '7.29.7' ],
+39 silly audit   '@babel/helper-plugin-utils': [ '7.29.7' ],
+39 silly audit   '@babel/helper-string-parser': [ '7.29.7' ],
+39 silly audit   '@babel/helper-validator-identifier': [ '7.29.7' ],
+39 silly audit   '@babel/helper-validator-option': [ '7.29.7' ],
+39 silly audit   '@babel/helpers': [ '7.29.7' ],
+39 silly audit   '@babel/parser': [ '7.29.8' ],
+39 silly audit   '@babel/plugin-transform-react-jsx-self': [ '7.29.7' ],
+39 silly audit   '@babel/plugin-transform-react-jsx-source': [ '7.29.7' ],
+39 silly audit   '@babel/template': [ '7.29.7' ],
+39 silly audit   '@babel/traverse': [ '7.29.8' ],
+39 silly audit   '@babel/types': [ '7.29.8' ],
+39 silly audit   '@esbuild/aix-ppc64': [ '0.28.2' ],
+39 silly audit   '@esbuild/android-arm': [ '0.28.2' ],
+39 silly audit   '@esbuild/android-arm64': [ '0.28.2' ],
+39 silly audit   '@esbuild/android-x64': [ '0.28.2' ],
+39 silly audit   '@esbuild/darwin-arm64': [ '0.28.2' ],
+39 silly audit   '@esbuild/darwin-x64': [ '0.28.2' ],
+39 silly audit   '@esbuild/freebsd-arm64': [ '0.28.2' ],
+39 silly audit   '@esbuild/freebsd-x64': [ '0.28.2' ],
+39 silly audit   '@esbuild/linux-arm': [ '0.28.2' ],
+39 silly audit   '@esbuild/linux-arm64': [ '0.28.2' ],
+39 silly audit   '@esbuild/linux-ia32': [ '0.28.2' ],
+39 silly audit   '@esbuild/linux-loong64': [ '0.28.2' ],
+39 silly audit   '@esbuild/linux-mips64el': [ '0.28.2' ],
+39 silly audit   '@esbuild/linux-ppc64': [ '0.28.2' ],
+39 silly audit   '@esbuild/linux-riscv64': [ '0.28.2' ],
+39 silly audit   '@esbuild/linux-s390x': [ '0.28.2' ],
+39 silly audit   '@esbuild/linux-x64': [ '0.28.2' ],
+39 silly audit   '@esbuild/netbsd-arm64': [ '0.28.2' ],
+39 silly audit   '@esbuild/netbsd-x64': [ '0.28.2' ],
+39 silly audit   '@esbuild/openbsd-arm64': [ '0.28.2' ],
+39 silly audit   '@esbuild/openbsd-x64': [ '0.28.2' ],
+39 silly audit   '@esbuild/openharmony-arm64': [ '0.28.2' ],
+39 silly audit   '@esbuild/sunos-x64': [ '0.28.2' ],
+39 silly audit   '@esbuild/win32-arm64': [ '0.28.2' ],
+39 silly audit   '@esbuild/win32-ia32': [ '0.28.2' ],
+39 silly audit   '@esbuild/win32-x64': [ '0.28.2' ],
+39 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+39 silly audit   '@jridgewell/remapping': [ '2.3.5' ],
+39 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+39 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+39 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+39 silly audit   '@napi-rs/lzma-linux-x64-gnu': [ '1.5.1' ],
+39 silly audit   '@rolldown/pluginutils': [ '1.0.0-beta.27' ],
+39 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-android-arm64': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-darwin-arm64': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-darwin-x64': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-freebsd-x64': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-openbsd-x64': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.62.4' ],
+39 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.62.4' ],
+39 silly audit   '@types/babel__core': [ '7.20.5' ],
+39 silly audit   '@types/babel__generator': [ '7.27.0' ],
+39 silly audit   '@types/babel__template': [ '7.4.4' ],
+39 silly audit   '@types/babel__traverse': [ '7.28.0' ],
+39 silly audit   '@types/estree': [ '1.0.9' ],
+39 silly audit   '@vitejs/plugin-react': [ '4.7.0' ],
+39 silly audit   'baseline-browser-mapping': [ '2.11.13' ],
+39 silly audit   browserslist: [ '4.28.8' ],
+39 silly audit   'caniuse-lite': [ '1.0.30001809' ],
+39 silly audit   'convert-source-map': [ '2.0.0' ],
+39 silly audit   debug: [ '4.4.3' ],
+39 silly audit   'electron-to-chromium': [ '1.5.403' ],
+39 silly audit   esbuild: [ '0.28.2' ],
+39 silly audit   escalade: [ '3.2.0' ],
+39 silly audit   fdir: [ '6.5.0' ],
+39 silly audit   fsevents: [ '2.3.3' ],
+39 silly audit   gensync: [ '1.0.0-beta.2' ],
+39 silly audit   'js-tokens': [ '4.0.0' ],
+39 silly audit   jsesc: [ '3.1.0' ],
+39 silly audit   json5: [ '2.2.3' ],
+39 silly audit   'lru-cache': [ '5.1.1' ],
+39 silly audit   'lucide-react': [ '0.468.0' ],
+39 silly audit   ms: [ '2.1.3' ],
+39 silly audit   nanoid: [ '3.3.18' ],
+39 silly audit   'node-releases': [ '2.0.53' ],
+39 silly audit   picocolors: [ '1.1.1' ],
+39 silly audit   picomatch: [ '4.0.5' ],
+39 silly audit   postcss: [ '8.5.26' ],
+39 silly audit   react: [ '19.2.8' ],
+39 silly audit   'react-dom': [ '19.2.8' ],
+39 silly audit   'react-refresh': [ '0.17.0' ],
+39 silly audit   rollup: [ '4.62.4' ],
+39 silly audit   scheduler: [ '0.27.0' ],
+39 silly audit   semver: [ '6.3.1' ],
+39 silly audit   'source-map-js': [ '1.2.1' ],
+39 silly audit   tinyglobby: [ '0.2.17' ],
+39 silly audit   'update-browserslist-db': [ '1.3.0' ],
+39 silly audit   vite: [ '7.3.6' ],
+39 silly audit   yallist: [ '3.1.1' ]
+39 silly audit }
+40 http cache @babel/types@https://registry.npmjs.org/@babel/types/-/types-7.29.8.tgz 1ms (cache hit)
+41 http cache @rollup/rollup-win32-x64-gnu@https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.62.4.tgz 0ms (cache hit)
+42 http cache @babel/traverse@https://registry.npmjs.org/@babel/traverse/-/traverse-7.29.8.tgz 0ms (cache hit)
+43 http cache @babel/parser@https://registry.npmjs.org/@babel/parser/-/parser-7.29.8.tgz 0ms (cache hit)
+44 http cache update-browserslist-db@https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.3.0.tgz 0ms (cache hit)
+45 http cache @babel/generator@https://registry.npmjs.org/@babel/generator/-/generator-7.29.8.tgz 0ms (cache hit)
+46 http cache rollup@https://registry.npmjs.org/rollup/-/rollup-4.62.4.tgz 0ms (cache hit)
+47 http cache react-dom@https://registry.npmjs.org/react-dom/-/react-dom-19.2.8.tgz 0ms (cache hit)
+48 http cache semver@https://registry.npmjs.org/semver/-/semver-6.3.1.tgz 0ms (cache hit)
+49 http cache postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.26.tgz 0ms (cache hit)
+50 http cache react@https://registry.npmjs.org/react/-/react-19.2.8.tgz 0ms (cache hit)
+51 http cache nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.18.tgz 0ms (cache hit)
+52 http cache node-releases@https://registry.npmjs.org/node-releases/-/node-releases-2.0.53.tgz 0ms (cache hit)
+53 http cache jsesc@https://registry.npmjs.org/jsesc/-/jsesc-3.1.0.tgz 0ms (cache hit)
+54 http cache json5@https://registry.npmjs.org/json5/-/json5-2.2.3.tgz 0ms (cache hit)
+55 http cache electron-to-chromium@https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.403.tgz 0ms (cache hit)
+56 http cache browserslist@https://registry.npmjs.org/browserslist/-/browserslist-4.28.8.tgz 0ms (cache hit)
+57 http cache baseline-browser-mapping@https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.11.13.tgz 0ms (cache hit)
+58 http cache @rollup/rollup-win32-x64-msvc@https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.62.4.tgz 0ms (cache hit)
+59 http cache caniuse-lite@https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001809.tgz 0ms (cache hit)
+60 http cache @esbuild/win32-x64@https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.28.2.tgz 0ms (cache hit)
+61 http cache vite@https://registry.npmjs.org/vite/-/vite-7.3.6.tgz 0ms (cache hit)
+62 http cache esbuild@https://registry.npmjs.org/esbuild/-/esbuild-0.28.2.tgz 0ms (cache hit)
+63 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 1263ms
+64 silly audit report {}
+65 info run esbuild@0.28.2 postinstall node_modules/esbuild node install.js
+66 info run esbuild@0.28.2 postinstall { code: 0, signal: null }
+67 warn cleanup Failed to remove some directories [
+67 warn cleanup   [
+67 warn cleanup     'D:\\FRUM\\HULK\\Bm security\\node_modules\\@esbuild\\.win32-x64-M2sC9G6b',
+67 warn cleanup     [Error: EPERM: operation not permitted, unlink 'D:\FRUM\HULK\Bm security\node_modules\@esbuild\.win32-x64-M2sC9G6b\esbuild.exe'] {
+67 warn cleanup       errno: -4048,
+67 warn cleanup       code: 'EPERM',
+67 warn cleanup       syscall: 'unlink',
+67 warn cleanup       path: 'D:\\FRUM\\HULK\\Bm security\\node_modules\\@esbuild\\.win32-x64-M2sC9G6b\\esbuild.exe'
+67 warn cleanup     }
+67 warn cleanup   ],
+67 warn cleanup   [
+67 warn cleanup     'D:\\FRUM\\HULK\\Bm security\\node_modules\\@rollup\\.rollup-win32-x64-msvc-78SCLq1v',
+67 warn cleanup     [Error: EPERM: operation not permitted, unlink 'D:\FRUM\HULK\Bm security\node_modules\@rollup\.rollup-win32-x64-msvc-78SCLq1v\rollup.win32-x64-msvc.node'] {
+67 warn cleanup       errno: -4048,
+67 warn cleanup       code: 'EPERM',
+67 warn cleanup       syscall: 'unlink',
+67 warn cleanup       path: 'D:\\FRUM\\HULK\\Bm security\\node_modules\\@rollup\\.rollup-win32-x64-msvc-78SCLq1v\\rollup.win32-x64-msvc.node'
+67 warn cleanup     }
+67 warn cleanup   ]
+67 warn cleanup ]
+68 silly CHANGE node_modules/@rollup/rollup-win32-x64-gnu
+69 silly CHANGE node_modules/@babel/types
+70 silly CHANGE node_modules/@babel/traverse
+71 silly CHANGE node_modules/@babel/parser
+72 silly CHANGE node_modules/@babel/generator
+73 silly CHANGE node_modules/update-browserslist-db
+74 silly CHANGE node_modules/semver
+75 silly CHANGE node_modules/rollup
+76 silly CHANGE node_modules/react-dom
+77 silly CHANGE node_modules/postcss
+78 silly CHANGE node_modules/react
+79 silly CHANGE node_modules/nanoid
+80 silly CHANGE node_modules/node-releases
+81 silly CHANGE node_modules/jsesc
+82 silly CHANGE node_modules/json5
+83 silly CHANGE node_modules/electron-to-chromium
+84 silly CHANGE node_modules/browserslist
+85 silly CHANGE node_modules/baseline-browser-mapping
+86 silly CHANGE node_modules/caniuse-lite
+87 silly CHANGE node_modules/@rollup/rollup-win32-x64-msvc
+88 silly CHANGE node_modules/@esbuild/win32-x64
+89 silly CHANGE node_modules/vite
+90 silly CHANGE node_modules/esbuild
+91 verbose cwd D:\FRUM\HULK\Bm security
+92 verbose os Windows_NT 10.0.18362
+93 verbose node v24.14.0
+94 verbose npm  v11.9.0
+95 verbose exit 0
+96 info ok
